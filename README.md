@@ -148,6 +148,17 @@ A backend infrastructure project exploring event ingestion, durable delivery que
 
 ---
 
+## Certifications & training
+
+### AI-ML Virtual Internship — AICTE · EduSkills
+
+`Jan 2026 – Mar 2026` · 10-week virtual internship
+
+- Completed the AI-ML Virtual Internship supported by Google for Developers' India Edu Program.
+- Awarded **Grade O (Outstanding)**.
+
+---
+
 ## Technical stack
 
 <div align="center">
