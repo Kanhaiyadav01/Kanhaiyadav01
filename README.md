@@ -11,6 +11,8 @@
 <h2>Kanhaiya Yadav</h2>
 <h3>Backend Developer · AI Engineering · Full Stack</h3>
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=700&color=00B4D8&center=true&vCenter=true&width=700&lines=Node.js+%7C+Express.js+%7C+PostgreSQL+%7C+Prisma;Python+%7C+FastAPI+%7C+Qdrant+%7C+RAG;Building+reliable+APIs+and+grounded+AI+systems;React+%7C+Next.js+%7C+TypeScript+%7C+Docker;Always+learning%2C+building%2C+and+shipping)](https://git.io/typing-svg)
+
 **Building reliable APIs, intelligent retrieval systems, and products that handle real-world edge cases.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanhaiya-yadav-2426a9330/)
