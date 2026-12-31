@@ -223,7 +223,7 @@ A backend infrastructure project exploring event ingestion, durable delivery que
 
 I write about what I am learning and build projects to test those ideas in practice.
 
-- [Technical engineering articles](https://github.com/Kanhaiyadav01/Technical-Engineering-Articles) · [Medium](https://medium.com/@kanhaiyakumar25213)
+- [Reading list: system design and backend threads by @Harry_The_Nerd](https://github.com/Kanhaiyadav01/Technical-Engineering-Articles) · [Medium](https://medium.com/@kanhaiyakumar25213)
 - Completed the **15 Days of Java Code** challenge by ChaiCode Labs.
 - Continuing daily DSA practice in Java, alongside backend architecture and AI engineering.
 
